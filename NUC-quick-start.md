@@ -1,4 +1,4 @@
-this chapter focuses on how to run AliOS Intel NUC open hardware platform.
+This doc focuses on how to run AliOS on Intel NUC open hardware platform.
 
 ## Download code and compile
 
