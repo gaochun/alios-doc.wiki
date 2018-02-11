@@ -21,8 +21,8 @@ To compile only boot/system image, you can use the following command instead:
 > xmake system image-stripped
 
 Note: 
-1. root privileges are required to compile the boot image.
-2. After the system compiles, boot.img and system.img.ext4 will be generated in the prebuild/images/aplk_nuc/ directory, they will be flash to NUC.
+1. Root privileges are required to compile the boot image.
+2. After the system compiles, boot.img and system.img.ext4 will be generated in the prebuild/images/aplk_nuc/ directory, they will be flashed to NUC.
 
 ## Flash AliOS images
 
