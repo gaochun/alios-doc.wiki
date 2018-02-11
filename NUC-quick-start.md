@@ -36,8 +36,10 @@ A USB boot disk is needed if you are flashing AliOS for the first time. NUC will
 
 * Debug OS image file: vendor/intel/aplk_nuc/build/usb-boot.img
 
-* Insert usb disk to NUC, and umount usb disk device(/dev/sdb for example):
+* Insert usb disk to NUC, and umount usb disk and flash (/dev/sdb for example):
+
 > sudo umount /dev/sdb*
+
 > dd if=/path/to/usb-boot.img of=/dev/sdb bs=8M
 
 **Launch debug OS**
